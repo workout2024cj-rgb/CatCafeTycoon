@@ -1,0 +1,11 @@
+# Render Blueprint: publishes the ready-made web build. Nothing is compiled on Render.
+services:
+  - type: web
+    name: cozy-cat-cafe
+    runtime: static
+    buildCommand: "echo The game is already built in build/web"
+    staticPublishPath: ./build/web
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache

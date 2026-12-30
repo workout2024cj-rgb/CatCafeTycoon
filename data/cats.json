@@ -1,0 +1,8 @@
+{
+	"biscuit": {"name": "Biscuit", "rarity": "Common", "look": "Old orange tabby", "personality": "Lazy, Affectionate", "activity": "Napping in sunbeams", "spot": "The counter, by the till", "treat": "Warm milk foam", "detail": "Acts as though you are late.",
+		"weights": {"nap": 1.9, "play": 0.4, "visit": 1.2, "follow": 1.3, "explore": 0.5, "box": 0.6, "counter": 1.5}, "voice": 0.85},
+	"pudding": {"name": "Pudding", "rarity": "Common", "look": "Round cream shorthair", "personality": "Foodie, Social", "activity": "Supervising the oven", "spot": "By the warm oven", "treat": "Butter crumb", "detail": "Smudge's sister. Greets everyone.",
+		"weights": {"nap": 1.0, "play": 0.8, "visit": 2.0, "follow": 0.8, "explore": 0.8, "box": 0.7, "counter": 0.6, "oven": 1.6}, "voice": 1.05},
+	"smudge": {"name": "Smudge", "rarity": "Common", "look": "Grey with a dark nose", "personality": "Curious, Mischievous", "activity": "Inspecting anything new", "spot": "Any open box", "treat": "Dried shrimp", "detail": "Pudding's brother. Collects corks.",
+		"weights": {"nap": 0.7, "play": 1.8, "visit": 0.9, "follow": 0.6, "explore": 2.0, "box": 2.2, "counter": 0.8}, "voice": 1.25}
+}

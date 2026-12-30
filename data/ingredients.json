@@ -1,0 +1,9 @@
+{
+	"beans": {"name": "Coffee beans", "cost": 1.0, "start": 10},
+	"tea": {"name": "Tea", "cost": 1.0, "start": 10},
+	"cocoa": {"name": "Cocoa", "cost": 0.8, "start": 8},
+	"milk": {"name": "Milk", "cost": 0.5, "start": 10},
+	"flour": {"name": "Flour", "cost": 0.3, "start": 10},
+	"sugar": {"name": "Sugar", "cost": 0.2, "start": 16},
+	"butter": {"name": "Butter", "cost": 0.5, "start": 10}
+}

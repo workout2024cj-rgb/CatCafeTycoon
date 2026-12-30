@@ -1,0 +1,8 @@
+{
+	"coffee": {"name": "Coffee", "price": 5, "station": "coffee", "seconds": 4, "needs": {"beans": 1}, "unlock": {}},
+	"tea": {"name": "Tea", "price": 5, "station": "tea", "seconds": 4, "needs": {"tea": 1}, "unlock": {}},
+	"cocoa": {"name": "Hot cocoa", "price": 6, "station": "stove", "seconds": 5, "needs": {"cocoa": 1, "milk": 1, "sugar": 1}, "unlock": {}},
+	"cookies": {"name": "Cookies", "price": 4, "station": "oven", "seconds": 6, "needs": {"flour": 1, "sugar": 1, "butter": 1}, "unlock": {}},
+	"latte": {"name": "Latte", "price": 8, "station": "coffee", "seconds": 5, "needs": {"beans": 1, "milk": 1}, "unlock": {"day": 3}},
+	"choc_cookies": {"name": "Chocolate cookies", "price": 6, "station": "oven", "seconds": 6, "needs": {"flour": 1, "sugar": 1, "butter": 1, "cocoa": 1}, "unlock": {"stars": 2}}
+}

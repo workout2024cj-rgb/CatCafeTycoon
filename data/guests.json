@@ -1,0 +1,19 @@
+{
+	"alder": {"name": "Mr. Alder", "sprite": "p_alder", "favorite": "coffee", "cat": "biscuit", "lines": ["Your grandmother made it just like this.", "I bought a cookbook. Ambitious, I know.", "I cooked for one. Then I cooked for four.", "Come to supper sometime. Bring the cat."]},
+	"priya": {"name": "Priya", "sprite": "p_priya", "favorite": "latte", "cat": "smudge", "lines": ["Is it all right if I study here?", "Three exams left. Smudge is helping.", "I think I'd rather draw maps than sell them.", "I changed course. I feel awake!"]},
+	"tomas": {"name": "Tomas", "sprite": "p_tomas", "favorite": "tea", "cat": "pudding", "lines": ["The light in here is lovely.", "I can't seem to finish a painting.", "A cat sat on the canvas. It's better now.", "This one is of your cafe."]},
+	"marcus": {"name": "Marcus", "sprite": "p_marcus", "favorite": "coffee", "cat": "biscuit", "lines": ["Quick one, please. Actually, no rush.", "I left my laptop at the office. On purpose.", "That cat has lunch figured out.", "I take a full hour now. A whole one."]},
+	"mei": {"name": "Mei", "sprite": "p_mei", "favorite": "cookies", "cat": "pudding", "lines": ["Something baked, please. Anything baked.", "Crisp edge, soft middle. Interesting.", "Don't mind the notebook.", "All right. I write the food column."]},
+	"dottie": {"name": "Dottie", "sprite": "p_dottie", "favorite": "cocoa", "cat": "smudge", "lines": ["Oh, look at all of you!", "I'm knitting something. It's a surprise.", "Tiny scarves, dear. For the cats.", "Biscuit wore his for a whole minute!"]},
+	"elena": {"name": "Elena", "sprite": "p_elena", "favorite": "tea", "cat": "biscuit", "lines": ["Just finished a night shift.", "This is the quiet part of my week.", "Somebody fell asleep on my shoes.", "Best hour I have. Thank you."]},
+	"hugo": {"name": "Hugo", "sprite": "p_hugo", "favorite": "coffee", "cat": "smudge", "lines": ["I'm a writer. Mostly I'm a sitter.", "My villain needs more whiskers.", "Chapter nine! He steals a napkin.", "The book's done. Smudge is on the cover."]},
+	"kit": {"name": "Kit", "sprite": "p_kit", "favorite": "cocoa", "cat": "smudge", "lines": ["I'm only here for the cocoa.", "I don't even like cats.", "It followed me. That's all.", "...Can I hold him?"]},
+	"wren": {"name": "Captain Wren", "sprite": "p_wren", "favorite": "coffee", "cat": "pudding", "lines": ["Strong as you can make it.", "I ran the ferry for thirty years.", "Your grandmother always waved from this window.", "She'd be proud. I'll tell her so."]},
+	"juniper": {"name": "Juniper", "sprite": "p_juniper", "favorite": "cookies", "cat": "biscuit", "lines": ["I run the rescue down the lane.", "You're good with them.", "I've some friends who need a home soon.", "I'm taking a day off. Here, obviously."]},
+	"g0": {"name": "Visitor", "sprite": "p_guest0", "walkin": true, "lines": ["What a sweet place!"]},
+	"g1": {"name": "Visitor", "sprite": "p_guest1", "walkin": true, "lines": ["Oh good, it's open again."]},
+	"g2": {"name": "Visitor", "sprite": "p_guest2", "walkin": true, "lines": ["I could smell the cookies outside."]},
+	"g3": {"name": "Visitor", "sprite": "p_guest3", "walkin": true, "lines": ["Is that a cat? Is that ANOTHER cat?"]},
+	"g4": {"name": "Visitor", "sprite": "p_guest4", "walkin": true, "lines": ["Take your time, I'm in no hurry."]},
+	"g5": {"name": "Visitor", "sprite": "p_guest5", "walkin": true, "lines": ["This is my kind of afternoon."]}
+}
